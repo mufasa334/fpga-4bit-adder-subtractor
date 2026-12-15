@@ -1,0 +1,36 @@
+# Operand A Switches (SW7..SW4)
+NET "SW[7]" LOC = "T5";  # A3
+NET "SW[6]" LOC = "V8";  # A2
+NET "SW[5]" LOC = "U8";  # A1
+NET "SW[4]" LOC = "N8";  # A0
+
+# Operand B Switches (SW3..SW0)
+NET "SW[3]" LOC = "M8";  # B3
+NET "SW[2]" LOC = "V9";  # B2
+NET "SW[1]" LOC = "T9";  # B1
+NET "SW[0]" LOC = "T10"; # B0
+
+# Pushbutton Mode S (0 = Add, 1 = Subtract)
+NET "BTNS" LOC = "B8";
+
+# Carry Flag LED (LD4) & Binary Result LEDs (LD3..LD0)
+NET "LD[4]" LOC = "M11"; # Carry Flag (C4)
+NET "LD[3]" LOC = "V15"; # Sum3
+NET "LD[2]" LOC = "U15"; # Sum2
+NET "LD[1]" LOC = "V16"; # Sum1
+NET "LD[0]" LOC = "U16"; # Sum0
+
+# 7-Segment Display Cathodes (Activ2--1e Low)
+NET "SEG[0]" LOC = "T17"; # CA
+NET "SEG[1]" LOC = "T18"; # CB
+NET "SEG[2]" LOC = "U17"; # CC
+NET "SEG[3]" LOC = "U18"; # CD
+NET "SEG[4]" LOC = "M14"; # CE
+NET "SEG[5]" LOC = "N14"; # CF
+NET "SEG[6]" LOC = "L14"; # CG
+
+# 7-Segment Display Anodes (Active Low)
+NET "AN[3]" LOC = "P17";
+NET "AN[2]" LOC = "P18";
+NET "AN[1]" LOC = "N15";
+NET "AN[0]" LOC = "N16";
